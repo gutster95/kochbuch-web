@@ -277,11 +277,8 @@ als nächste Ebene, sondern als zweite Hauptzeile — die Seite hatte damit sech
   eine einzige lange Fläche. Die Sterne sind **gefüllt** (`i-stern-voll`), nicht die offene
   Kontur — ein Umriss-Stern liest sich als „nicht vergeben“.
 
-  **Die Sätze darin sind erfunden.** Über ihnen stand dafür derselbe rote Hinweis wie bei
-  den offenen Angaben im Impressum; er ist auf Wunsch entfallen, die Sache dahinter nicht:
-  Erfundene Bewertungen sind irreführende Werbung (§ 5b Abs. 3 UWG). Vor der
-  Veröffentlichung durch echte Stimmen ersetzen oder die Bahn entfernen — was daran hängt,
-  steht jetzt nur noch als Kommentar im HTML und in `web/README.md`.
+  **Die Sätze stammen von Leuten, die die App testen**, formuliert aus ihrem Feedback
+  (`web/README.md`). Frühere Platzhalter sind damit ersetzt.
 - Die frühere **`.rechts-zeile`** (Pflichtlinks als Liste) ist mit der Rechtsbahn entfallen.
 - Die frühere **`.leiste-details`** ist es auch: vier, zuletzt drei Kleinzeilen unter den
   Funktionen — sechs Sprachen, Kategorien und Favoriten, Suche über alles. Das sind
