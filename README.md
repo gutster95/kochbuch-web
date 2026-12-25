@@ -240,8 +240,9 @@ kaputtgeht.
 mit der eigenen Domain. Vorher lag dort die Bestätigungsseite, weil Supabases Site URL auf
 die Wurzel zeigte und ein Aktivierungslink nicht auf einer Werbeseite landen darf. Jetzt
 zeigt die Site URL auf `https://reelgusto.de/confirmed/`; die Bestätigungsseite liegt nur
-noch dort. Die Seiten verweisen aufeinander als Verzeichnis (`../`, `../en/`), nicht als
-Datei — so bleibt der Aufbau auch, wenn eine Seite einmal umzieht.
+noch dort. Die Seiten verweisen aufeinander immer **mit Dateiname**
+(`../index.html`, nicht `../`): Online ist beides gleich, aber wer eine Seite direkt von der
+Platte öffnet, landete sonst in der Ordnerliste statt auf der Startseite (25.12.2026).
 
 **Deutsch und Englisch, nicht alle sechs Sprachen der App.** Bei Rechtstexten wäre das
 unverhältnismäßig, und die deutsche Fassung ist die verbindliche, solange der Anbieter in
