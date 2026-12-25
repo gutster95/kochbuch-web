@@ -152,10 +152,13 @@ Zehntel).
 Bis dahin hat der Block **keine** Handlung, und das ist Absicht: Ein Vormerken-Knopf stand
 dort kurz und ist wieder raus — er sammelte Adressen für einen Verteiler, den es nicht gibt.
 
-**Die Stimmen auf der Startseite sind Beispiele, keine echten.** Der Nutzer will die Bahn
-behalten (25.12.2026). Vor der Veröffentlichung gehören echte Stimmen hinein, mit Zustimmung der
-Leute, deren Namen darunter stehen: Erfundene Bewertungen sind irreführende Werbung (§ 5b
-Abs. 3 UWG). `class="todo"` findet diese Stelle nicht.
+**Die Stimmen auf der Startseite sind echt.** Karin, Joana und Arthur sowie Justin testen die
+App; die Sätze sind aus ihrem Feedback formuliert (Auskunft des Nutzers, 25.12.2026). Bis dahin
+stand hier, sie seien erfunden - das galt für frühere Platzhalter. Neue Stimmen nur nach
+demselben Muster: echte Rückmeldung, echte Person, mit deren Einverständnis.
+
+Beim Kopieren nach `kochbuch-web` nicht anfassen: `CNAME` und `bilder/header-quelle.webp`, die
+gibt es nur online.
 
 **Solange Platzhalter drinstehen, tragen alle Seiten `<meta name="robots" content="noindex">`.**
 Ein unvollständiges Impressum ist abmahnfähig, und wer es nicht findet, mahnt es nicht ab;

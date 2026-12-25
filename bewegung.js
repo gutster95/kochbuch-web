@@ -46,24 +46,25 @@
 
     function zeichnen() {
       geplant = false;
-      var x;
+      var voll;
       if (weg.classList.contains('rollt')) {
         var strecke = weg.offsetHeight - feld.offsetHeight;
         var oben = parseFloat(getComputedStyle(feld).top);
         var p = (oben - weg.getBoundingClientRect().top) / strecke;
-        x = Math.max(0, Math.min(1, p)) * zuege.length;
-        var dran = Math.min(zuege.length - 1, Math.floor(x));
+        var dran = Math.min(zuege.length - 1, Math.floor(Math.max(0, Math.min(1, p)) * zuege.length));
+        /* Der erste Balken laeuft erst los, wenn man das Feld auch sieht. */
+        voll = feld.getBoundingClientRect().top < innerHeight * 0.45 ? dran + 1 : 0;
         zuege.forEach(function (z, i) {
           z.classList.toggle('aktiv', i === dran);
           z.classList.toggle('war', i < dran);
         });
       } else {
         var rest = reihe.scrollWidth - reihe.clientWidth;
-        x = 1 + (rest > 0 ? reihe.scrollLeft / rest : 0) * (zuege.length - 1);
+        voll = 1 + Math.round((rest > 0 ? reihe.scrollLeft / rest : 0) * (zuege.length - 1));
       }
-      balken.forEach(function (b, i) {
-        b.style.setProperty('--voll', Math.max(0, Math.min(1, x - i)).toFixed(3));
-      });
+      /* Ganz oder gar nicht: Liefe der Balken mit dem Scrollweg mit, bliebe er fast
+         immer irgendwo in der Mitte stehen (Rueckmeldung vom 25.12.2026). */
+      balken.forEach(function (b, i) { b.classList.toggle('voll', i < voll); });
     }
     function planen() {
       if (!geplant) { geplant = true; requestAnimationFrame(zeichnen); }

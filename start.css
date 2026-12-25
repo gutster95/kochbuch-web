@@ -248,7 +248,8 @@ main { padding: 0; }
 
 .zuege { display: grid; gap: var(--sp-lg); }
 .balken { display: none; gap: 6px; }
-.balken i { flex: 1; height: 6px; border-radius: 99px; background: linear-gradient(var(--clay-500), var(--clay-500)) 0 0 / calc(var(--voll, 0) * 100%) 100% no-repeat var(--clay-100); }
+.balken i { flex: 1; height: 6px; border-radius: 99px; background: linear-gradient(var(--clay-500), var(--clay-500)) 0 0 / 0 100% no-repeat var(--clay-100); }
+.balken .voll { background-size: 100% 100%; }
 .zug {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -271,7 +272,7 @@ main { padding: 0; }
   erste zeigt seinen Rahmen; jedes schiebt sein Bild in denselben Ausschnitt. So steht die
   Seite ohne Skript als vier normale Zeilen da, ohne dass etwas doppelt im Dokument steht.
 */
-.rollt { --feld: min(calc(100svh - 72px - 32px), 740px); --geraet: min(276px, calc((var(--feld) - 72px) * 0.455)); height: calc(var(--feld) + 240svh); }
+.rollt { --feld: min(calc(100svh - 72px - 32px), 740px); --geraet: min(276px, calc((var(--feld) - 72px) * 0.455)); height: calc(var(--feld) + 200svh); }
 .rollt .rundgang-feld {
   position: sticky;
   top: calc(72px + (100svh - 72px - var(--feld)) / 2);
@@ -354,6 +355,8 @@ main { padding: 0; }
 
   /* Der Preis wechselt sichtbar, wenn man Monatlich/Jaehrlich umschaltet. */
   .plan-preis b, .plan-preis span { display: inline-block; animation: aufsteigen 0.35s both; }
+
+  .balken i { transition: background-size 0.65s cubic-bezier(0.3, 0.7, 0.1, 1); }
 
   .knopf { transition: background-color 0.2s, box-shadow 0.2s, scale 0.2s; }
   .knopf:active { scale: 0.97; }

@@ -29,7 +29,8 @@ weiter, ebenso der Aufbau; Bauteile und Auftritte nicht).
   nicht. Der Preisumschalter bleibt reines CSS (`:has`).
 - **Die vier Funktionen teilen sich ein Gerät** (`.rundgang`). Vier Zeilen, abwechselnd links
   und rechts, wiederholten sich zu stark (Rückmeldung vom 25.12.2026). Ab 48rem haftet das Feld,
-  beim Scrollen wechseln Text und Bildschirm, die Balken stammen aus dem Kochmodus. Der
+  beim Scrollen wechseln Text und Bildschirm, die Balken stammen aus dem Kochmodus und füllen sich
+  je Abschnitt ganz, nie anteilig. Der
   Bildschirm rastet je Abschnitt ein und klebt nicht am Finger, sonst bliebe er halb verschoben
   stehen. Am Telefon passen Text und Gerät nicht zusammen ins Fenster, dort wird gewischt. Ohne
   Skript und bei „Bewegung reduzieren" stehen auf breiten Fenstern vier normale Zeilen da.
