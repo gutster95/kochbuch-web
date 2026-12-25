@@ -73,7 +73,7 @@
         <li><a href="#drittland">Übermittlung in Drittländer</a></li>
         <li><a href="#dauer">Speicherdauer</a></li>
         <li><a href="#geteilt">Geteilte Kochbücher</a></li>
-        <li><a href="#dritte">Inhalte Dritter aus TikTok und Instagram</a></li>
+        <li><a href="#dritte">Inhalte Dritter aus TikTok, Instagram und YouTube</a></li>
         <li><a href="#geraet">Das Sprachmodell und was auf dem Gerät bleibt</a></li>
         <li><a href="#rechte">Deine Rechte</a></li>
         <li><a href="#website">Diese Website</a></li>
@@ -254,13 +254,18 @@
           </tr>
           <tr>
             <td><strong>Apify</strong><br>Apify Technologies s.r.o., Tschechien</td>
-            <td>Abruf des öffentlich zugänglichen Beitrags hinter dem Link; steht das Rezept nicht im Text, auch das Transkript der Tonspur. Dafür läuft auf der Plattform von Apify ein Programm des Drittanbieters <code>sian.agency</code></td>
+            <td>Bei TikTok und Instagram: Abruf des öffentlich zugänglichen Beitrags hinter dem Link; steht das Rezept nicht im Text, auch das Transkript der Tonspur. Dafür läuft auf der Plattform von Apify ein Programm des Drittanbieters <code>sian.agency</code></td>
             <td>ausschließlich die Beitrags-URL — kein Bezug zu deinem Konto</td>
           </tr>
           <tr>
             <td><strong>Google</strong><br>Google Ireland Ltd. / Google LLC (USA)</td>
             <td>Sprachmodell (Gemini), das aus dem Text Titel, Zutaten und Arbeitsschritte herausschreibt, fremdsprachige Rezepte übersetzt und Nährwerte schätzt</td>
             <td>der Text des Beitrags bzw. das Transkript, für Nährwerte und Übersetzung auch die Angaben im Rezept, jeweils ohne Kontobezug</td>
+          </tr>
+          <tr>
+            <td><strong>YouTube</strong><br>Google Ireland Ltd. / Google LLC (USA)</td>
+            <td>Bei YouTube-Links: Abruf von Titel, Beschreibung, Vorschaubild und Kanalname über die YouTube API Services; steht das Rezept nicht in der Beschreibung, wertet Gemini das öffentliche Video aus</td>
+            <td>ausschließlich die Kennung des Videos — kein Bezug zu deinem Konto</td>
           </tr>
           <tr>
             <td><strong>RevenueCat</strong><br>RevenueCat Inc., USA</td>
@@ -362,7 +367,7 @@
       sich auch Rezepte aus verknüpften Kochbüchern, also auch deine durch die andere Seite.
     </p>
 
-    <h2 id="dritte">8. Inhalte Dritter aus TikTok und Instagram</h2>
+    <h2 id="dritte">8. Inhalte Dritter aus TikTok, Instagram und YouTube</h2>
     <p>
       Wenn du einen Link importierst, rufen wir den öffentlich zugänglichen Beitrag ab und
       speichern daraus Rezeptangaben, die Adresse des Vorschaubilds sowie die Urheberangaben
@@ -385,6 +390,12 @@
       Reel Gusto verarbeitet werden, schreib uns an
       <a href="mailto:info@reelgusto.de">info@reelgusto.de</a> und nenne uns den Link — wir
       prüfen das und entfernen die daraus entstandenen Inhalte.
+    </p>
+
+    <p>
+      <strong>YouTube.</strong> Für YouTube-Links nutzt Reel Gusto die YouTube API Services.
+      Wir greifen dabei nicht auf dein YouTube- oder Google-Konto zu. Es gilt zusätzlich die
+      <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>.
     </p>
 
     <h2 id="geraet">9. Das Sprachmodell und was auf dem Gerät bleibt</h2>
