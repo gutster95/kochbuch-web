@@ -22,7 +22,7 @@
   abgeleitet: Die Empfaengerliste entspricht den tatsaechlich angebundenen
   Diensten (SupabaseModule, functions/scrape, functions/refine,
   SubscriptionManager, Brevo als SMTP), die Speicherdauern den tatsaechlich
-  eingerichteten Fristen (CACHE_TTL_DAYS = 90, Migration 014, die sieben Tage in
+  eingerichteten Fristen (CACHE_TTL_DAYS = 30, Migration 039, die sieben Tage in
   cookbook_invites). Wer an einer dieser Stellen etwas aendert, aendert sie hier
   mit - eine Datenschutzerklaerung, die etwas anderes behauptet als der Code
   tut, ist schlimmer als keine.
@@ -134,7 +134,7 @@
       Vorübergehend speichern wir außerdem den <strong>Originaltext des Beitrags</strong>
       und, falls erzeugt, das <strong>Transkript der Tonspur</strong>. Sie dienen dazu,
       fehlende Angaben wie die Portionszahl nachzutragen und Fehler bei der Aufbereitung zu
-      klären, und werden nach 90 Tagen automatisch gelöscht (siehe
+      klären, und werden nach 30 Tagen automatisch gelöscht (siehe
       <a href="#dauer">Speicherdauer</a>).
     </p>
     <p>
@@ -322,9 +322,9 @@
         </thead>
         <tbody>
           <tr><td>Konto, Rezepte, Bilder, Wochenplan, Favoriten</td><td>bis du dein Konto löschst</td></tr>
-          <tr><td>Originaltext und Transkript eines Beitrags</td><td><strong>90 Tage</strong>, dann automatisch entfernt</td></tr>
-          <tr><td>Zwischenspeicher abgerufener Beiträge</td><td><strong>90 Tage</strong>, dann automatisch gelöscht</td></tr>
-          <tr><td>Kopie eines per Link weitergegebenen Rezepts</td><td>bis die empfangende Person sie löscht; für Originaltext und Transkript darin beginnen die 90 Tage mit dem Annehmen neu</td></tr>
+          <tr><td>Originaltext und Transkript eines Beitrags</td><td><strong>30 Tage</strong>, dann automatisch entfernt</td></tr>
+          <tr><td>Zwischenspeicher abgerufener Beiträge</td><td><strong>30 Tage</strong>, dann automatisch gelöscht</td></tr>
+          <tr><td>Kopie eines per Link weitergegebenen Rezepts</td><td>bis die empfangende Person sie löscht; für Originaltext und Transkript darin beginnen die 30 Tage mit dem Annehmen neu</td></tr>
           <tr><td>Einladungscodes</td><td>7 Tage, danach ungültig</td></tr>
           <tr><td>Freigabelinks</td><td>30 Tage gültig, spätestens rund eine Woche danach gelöscht</td></tr>
           <tr><td>Feedback</td><td>in der Datenbank bis du dein Konto löschst; die Nachricht in unserem Postfach, bis dein Anliegen erledigt ist</td></tr>
