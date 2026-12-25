@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#E8E2D6">
+<meta name="theme-color" content="#A7482E">
 <!-- noindex, solange die Angaben Platzhalter sind (siehe web/README.md).
      Raus, sobald Anschrift und Kontakt stehen. -->
 <meta name="robots" content="noindex">
@@ -34,14 +34,13 @@
 
 <header class="kopf">
   <div class="kopf-inhalt">
-    <a class="marke" href="../"><img class="marke-logo" src="../bilder/logo.svg" width="26" height="26" alt="">Reel Gusto</a>
+    <a class="marke" href="../"><img class="marke-logo" src="../bilder/zeichen.svg" width="28" height="28" alt="">Reel Gusto</a>
     <nav class="kopf-nav" aria-label="Seitenbereiche">
       <a class="nur-breit" href="../#verwandlung">Wie es geht</a>
       <a class="nur-breit" href="../#funktionen">Funktionen</a>
       <a class="nur-breit" href="../#holen">Preis</a>
       <span class="sprachen">
         <span aria-current="true">DE</span>
-        <span class="teiler" aria-hidden="true">·</span>
         <a href="../en/privacy/index.html" hreflang="en">EN</a>
       </span>
     </nav>
@@ -49,7 +48,8 @@
 </header>
 
 <main id="inhalt" tabindex="-1">
-  <div class="inhalt">
+  <div class="titelflaeche">
+    <div class="inhalt">
 
     <h1>Datenschutzerklärung</h1>
     <p class="stand">Stand: <span class="todo">TT.MM.JJJJ einsetzen</span></p>
@@ -59,6 +59,10 @@
       Menschen teilen lassen, die du dazu einlädst. Was dafür verarbeitet wird, steht hier
       vollständig — auch das, was uns selbst nicht gefällt.
     </p>
+    </div>
+  </div>
+  <div class="bogen">
+  <div class="inhalt">
 
     <nav class="verzeichnis" aria-label="Inhalt">
       <ol>
@@ -111,6 +115,12 @@
       Die E-Mail-Adresse muss bestätigt werden, bevor das Konto nutzbar ist. Dafür senden
       wir eine einzelne Nachricht mit einem Aktivierungslink.
     </p>
+    <p>
+      Meldest du dich stattdessen <strong>mit Google oder Apple</strong> an, erhalten wir von
+      dort deine E-Mail-Adresse, eine Kennung deines Kontos und, soweit übermittelt, deinen
+      Namen. Dein Passwort bei Google oder Apple erfahren wir nicht. Bei Apple kannst du deine
+      Adresse verbergen; wir sehen dann nur eine Weiterleitungsadresse.
+    </p>
 
     <h3>Rezepte und alles, was daran hängt</h3>
     <p>
@@ -122,9 +132,9 @@
     </p>
     <p>
       Vorübergehend speichern wir außerdem den <strong>Originaltext des Beitrags</strong>
-      und, falls erzeugt, das <strong>Transkript der Tonspur</strong>. Sie dienen
-      ausschließlich dazu, ein misslungenes Rezept ohne erneuten Abruf noch einmal auswerten
-      zu können, und werden nach 90 Tagen automatisch gelöscht (siehe
+      und, falls erzeugt, das <strong>Transkript der Tonspur</strong>. Sie dienen dazu,
+      fehlende Angaben wie die Portionszahl nachzutragen und Fehler bei der Aufbereitung zu
+      klären, und werden nach 90 Tagen automatisch gelöscht (siehe
       <a href="#dauer">Speicherdauer</a>).
     </p>
     <p>
@@ -137,7 +147,28 @@
     <p>
       Wenn du dein Kochbuch mit jemandem teilst, speichern wir die Verknüpfung der beiden
       Konten sowie den dafür erzeugten <strong>Einladungscode</strong> samt Ablaufzeitpunkt
-      und der Angabe, wer ihn eingelöst hat.
+      und der Angabe, wer ihn eingelöst hat, und ob du der anderen Person das Bearbeiten
+      deiner Rezepte erlaubt hast.
+    </p>
+    <p>
+      Gibst du ein einzelnes Rezept per <strong>Freigabelink</strong> weiter, speichern wir
+      den Code des Links, das Rezept, dein Konto und das Ablaufdatum.
+    </p>
+
+    <h3>Feedback</h3>
+    <p>
+      Schickst du uns Feedback aus der App, speichern wir deine Nachricht zusammen mit deiner
+      E-Mail-Adresse, der App-Version, dem Gerätemodell und der Sprache, damit wir antworten
+      und Fehler nachstellen können.
+    </p>
+
+    <h3>Melden und Blockieren</h3>
+    <p>
+      Meldest du ein Rezept, speichern wir deinen Grund und deine Erläuterung zusammen mit
+      Titel, Bildadresse und Quelle des Rezepts sowie den Kennungen beider Konten; außerdem
+      erreicht uns die Meldung per E-Mail mit deiner Adresse und den Geräteangaben.
+      Blockierst du eine Person, speichern wir, dass du sie blockiert hast. Die andere Seite
+      erfährt von uns nicht, wer sie gemeldet oder blockiert hat.
     </p>
 
     <h3>Importe und Abo</h3>
@@ -174,6 +205,14 @@
           <tr>
             <td>Beitrag abrufen und zu einem Rezept aufbereiten</td>
             <td>Art. 6 Abs. 1 lit. b DSGVO</td>
+          </tr>
+          <tr>
+            <td>Feedback beantworten und auswerten</td>
+            <td>Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse, Anfragen zu beantworten und die App zu verbessern)</td>
+          </tr>
+          <tr>
+            <td>Meldungen prüfen, Blockierungen durchsetzen</td>
+            <td>Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse am Schutz der Nutzer und fremder Rechte)</td>
           </tr>
           <tr>
             <td>Freikontingent zählen, Abo prüfen</td>
@@ -215,13 +254,13 @@
           </tr>
           <tr>
             <td><strong>Apify</strong><br>Apify Technologies s.r.o., Tschechien</td>
-            <td>Abruf des öffentlich zugänglichen Beitrags hinter dem Link</td>
+            <td>Abruf des öffentlich zugänglichen Beitrags hinter dem Link; steht das Rezept nicht im Text, auch das Transkript der Tonspur. Dafür läuft auf der Plattform von Apify ein Programm des Drittanbieters <code>sian.agency</code></td>
             <td>ausschließlich die Beitrags-URL — kein Bezug zu deinem Konto</td>
           </tr>
           <tr>
             <td><strong>Google</strong><br>Google Ireland Ltd. / Google LLC (USA)</td>
-            <td>Sprachmodell (Gemini), das aus dem Text Titel, Zutaten und Arbeitsschritte herausschreibt und fremdsprachige Rezepte übersetzt</td>
-            <td>der Text des Beitrags bzw. das Transkript, ohne Kontobezug</td>
+            <td>Sprachmodell (Gemini), das aus dem Text Titel, Zutaten und Arbeitsschritte herausschreibt, fremdsprachige Rezepte übersetzt und Nährwerte schätzt</td>
+            <td>der Text des Beitrags bzw. das Transkript, für Nährwerte und Übersetzung auch die Angaben im Rezept, jeweils ohne Kontobezug</td>
           </tr>
           <tr>
             <td><strong>RevenueCat</strong><br>RevenueCat Inc., USA</td>
@@ -230,8 +269,8 @@
           </tr>
           <tr>
             <td><strong>Brevo</strong><br>Sendinblue SAS, Frankreich</td>
-            <td>Versand der Bestätigungs- und Passwortmails</td>
-            <td>E-Mail-Adresse</td>
+            <td>Versand der Bestätigungs- und Passwortmails; Zustellung deines Feedbacks und deiner Meldungen an uns</td>
+            <td>E-Mail-Adresse, bei Feedback und Meldungen auch die Nachricht samt den oben genannten Geräteangaben</td>
           </tr>
           <tr>
             <td><strong>Google Workspace</strong><br>Google Ireland Ltd. / Google LLC (USA)</td>
@@ -246,7 +285,8 @@
       <em>keine</em> Auftragsverarbeiter, sondern eigenständig Verantwortliche: Der Kaufvertrag
       über das Abo kommt mit ihnen zustande, sie wickeln die Zahlung ab und führen die
       Umsatzsteuer ab. Für diese Verarbeitung gelten deren eigene Datenschutzhinweise. Wir
-      erfahren nur, <em>dass</em> ein Abo besteht — nicht, womit bezahlt wurde.
+      erfahren nur, <em>dass</em> ein Abo besteht — nicht, womit bezahlt wurde. Eigenständig
+      verantwortlich sind Google und Apple auch für die Anmeldung mit ihrem Konto.
     </p>
 
     <div class="hinweis">
@@ -284,7 +324,12 @@
           <tr><td>Konto, Rezepte, Bilder, Wochenplan, Favoriten</td><td>bis du dein Konto löschst</td></tr>
           <tr><td>Originaltext und Transkript eines Beitrags</td><td><strong>90 Tage</strong>, dann automatisch entfernt</td></tr>
           <tr><td>Zwischenspeicher abgerufener Beiträge</td><td><strong>90 Tage</strong>, dann automatisch gelöscht</td></tr>
+          <tr><td>Kopie eines per Link weitergegebenen Rezepts</td><td>bis die empfangende Person sie löscht; für Originaltext und Transkript darin beginnen die 90 Tage mit dem Annehmen neu</td></tr>
           <tr><td>Einladungscodes</td><td>7 Tage, danach ungültig</td></tr>
+          <tr><td>Freigabelinks</td><td>30 Tage gültig, spätestens rund eine Woche danach gelöscht</td></tr>
+          <tr><td>Feedback</td><td>in der Datenbank bis du dein Konto löschst; die Nachricht in unserem Postfach, bis dein Anliegen erledigt ist</td></tr>
+          <tr><td>Meldungen</td><td>in der Datenbank ein Jahr, dann automatisch gelöscht; die E-Mail dazu, bis der Fall erledigt ist</td></tr>
+          <tr><td>Blockierungen</td><td>bis du sie aufhebst oder eines der beiden Konten gelöscht wird</td></tr>
           <tr><td>Verbindungsdaten der Server</td><td>kurzfristig zur Fehlersuche</td></tr>
         </tbody>
       </table>
@@ -304,30 +349,42 @@
       werden nicht geteilt.
     </p>
     <p>
-      Fremde Rezepte lassen sich ansehen und kochen, aber nicht ändern oder löschen. Die
+      Fremde Rezepte lassen sich ansehen und kochen, aber nicht löschen. Ändern kann sie die
+      andere Seite nur, wenn du es ihr in den Einstellungen erlaubst. Ein Bild setzen kann
+      jede Person, die das Rezept sieht. Die
       Verknüpfung kannst du jederzeit in den Einstellungen wieder lösen; die Rezepte der
       Gegenseite verschwinden dann aus deiner Ansicht.
+    </p>
+    <p>
+      <strong>Freigabelinks:</strong> Wer angemeldet ist und den Link hat, kann das Rezept
+      ansehen und eine eigene Kopie samt Bild und Quellenangaben übernehmen. Diese Kopie
+      bleibt bestehen, auch wenn du dein Rezept oder dein Konto löschst. Weitergeben lassen
+      sich auch Rezepte aus verknüpften Kochbüchern, also auch deine durch die andere Seite.
     </p>
 
     <h2 id="dritte">8. Inhalte Dritter aus TikTok und Instagram</h2>
     <p>
       Wenn du einen Link importierst, rufen wir den öffentlich zugänglichen Beitrag ab und
-      speichern daraus Rezeptangaben, ein Vorschaubild sowie die Urheberangaben des
-      Beitrags. Dabei können personenbezogene Daten <strong>Dritter</strong> verarbeitet
+      speichern daraus Rezeptangaben, die Adresse des Vorschaubilds sowie die Urheberangaben
+      des Beitrags. Dabei können personenbezogene Daten <strong>Dritter</strong> verarbeitet
       werden — etwa der Name der Person, die den Beitrag veröffentlicht hat. Rechtsgrundlage
       ist Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse liegt darin, ein Rezept
       auffindbar und seiner Quelle zurechenbar zu halten.
     </p>
     <p>
-      <strong>Vorschaubilder sind nicht öffentlich abrufbar.</strong> Sie liegen in einem
-      geschlossenen Speicher und werden nur an angemeldete Konten ausgeliefert, die das
-      betreffende Rezept sehen dürfen.
+      <strong>Das Vorschaubild selbst liegt nur auf deinem Gerät.</strong> Bilder aus früheren
+      Importen liegen noch auf unserem Server, bis sie auf deine Geräte übertragen sind; dafür
+      merken wir uns vorübergehend mit einer zufälligen Gerätekennung, welche schon da sind. Die App lädt es
+      direkt beim jeweiligen Netzwerk; dabei erhält dieses, wie bei jedem Seitenaufruf, deine
+      IP-Adresse. Dasselbe geschieht auf den Geräten von Personen, die das Rezept sehen
+      dürfen. Fotos, die du selbst hinzufügst, liegen dagegen in deinem Konto, in einem
+      geschlossenen Speicher.
     </p>
     <p>
       Wenn du Urheber eines Beitrags bist und nicht möchtest, dass Inhalte daraus in
       Reel Gusto verarbeitet werden, schreib uns an
-      <a href="mailto:info@reelgusto.de">info@reelgusto.de</a> — wir entfernen sie und
-      sperren die Quelle für künftige Importe.
+      <a href="mailto:info@reelgusto.de">info@reelgusto.de</a> und nenne uns den Link — wir
+      prüfen das und entfernen die daraus entstandenen Inhalte.
     </p>
 
     <h2 id="geraet">9. Das Sprachmodell und was auf dem Gerät bleibt</h2>
@@ -336,8 +393,13 @@
       schreibt ein Sprachmodell Titel, Zutaten und Zubereitungsschritte heraus und übersetzt
       sie, wenn nötig, in deine Gerätesprache. Dafür geht der Text über unseren Server an
       Googles Gemini — ohne Kontobezug, ohne Kennnummer, nur der Text selbst (siehe
-      <a href="#empfaenger">Abschnitt 4</a>). Dasselbe passiert, wenn du in der App
-      <em>Neu auswerten</em> wählst; das geht je Rezept höchstens dreimal am Tag.
+      <a href="#empfaenger">Abschnitt 4</a>). Änderst du die Zutaten eines Rezepts, schätzt
+      dasselbe Modell die Nährwerte neu; dafür gehen die Zutaten auf demselben Weg dorthin.
+    </p>
+    <p>
+      In welcher Sprache ein Text geschrieben ist, erkennt die App direkt auf dem Gerät. Unter
+      Android nutzt sie dafür Googles <em>ML Kit</em>: Der Text bleibt auf dem Gerät, Google
+      kann nach eigenen Angaben aber technische Nutzungs- und Gerätedaten erhalten.
     </p>
     <p>
       Auf dem Gerät bleibt eine Kopie deiner Rezepte, damit die App ohne Wartezeit
@@ -384,6 +446,7 @@
     </p>
 
   </div>
+  </div>
 </main>
 
 <footer class="seitenfuss">
@@ -391,10 +454,10 @@
     <div class="fuss-raster">
       <div>
         <a class="fuss-marke" href="../">
-          <img class="marke-logo" src="../bilder/logo.svg" width="24" height="24" alt="">
+          <img class="marke-logo" src="../bilder/zeichen.svg" width="28" height="28" alt="">
           Reel Gusto
         </a>
-        <p class="fuss-satz">Rezepte aus Reels, sortiert und übersetzt. Für Android in Vorbereitung, für das iPhone in Arbeit.</p>
+        <p class="fuss-satz">Rezepte aus Reels, sortiert und übersetzt.</p>
       </div>
       <div class="fuss-spalte">
         <b>Die App</b>
@@ -418,7 +481,6 @@
       <span>© 2026 Reel Gusto</span>
       <span class="sprachen">
         <span aria-current="true">DE</span>
-        <span class="teiler" aria-hidden="true">·</span>
         <a href="../en/" hreflang="en">EN</a>
       </span>
     </div>

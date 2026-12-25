@@ -152,14 +152,10 @@ Zehntel).
 Bis dahin hat der Block **keine** Handlung, und das ist Absicht: Ein Vormerken-Knopf stand
 dort kurz und ist wieder raus — er sammelte Adressen für einen Verteiler, den es nicht gibt.
 
-**Und die Stimmen auf der Startseite sind erfunden.** Die Bahn `#stimmen` trägt drei
-Zitate, die es so nie gegeben hat; sie stehen als Beispiel, bis es echte gibt. Über ihnen lag
-derselbe rote Hinweis wie im Impressum — er ist auf Wunsch entfernt worden, **die Pflicht
-dahinter nicht**: Erfundene Bewertungen sind irreführende Werbung (§ 5b Abs. 3 UWG, seit
-2022 ausdrücklich geregelt). Entweder echte Stimmen einsetzen — mit der Zustimmung der
-Leute, deren Namen darunter stehen — oder die ganze Bahn entfernen. Seit der Hinweis weg
-ist, steht das nur noch hier und als Kommentar im HTML; **`class="todo"` findet diese Stelle
-nicht mehr.**
+**Die Stimmen auf der Startseite sind Beispiele, keine echten.** Der Nutzer will die Bahn
+behalten (25.12.2026). Vor der Veröffentlichung gehören echte Stimmen hinein, mit Zustimmung der
+Leute, deren Namen darunter stehen: Erfundene Bewertungen sind irreführende Werbung (§ 5b
+Abs. 3 UWG). `class="todo"` findet diese Stelle nicht.
 
 **Solange Platzhalter drinstehen, tragen alle Seiten `<meta name="robots" content="noindex">`.**
 Ein unvollständiges Impressum ist abmahnfähig, und wer es nicht findet, mahnt es nicht ab;
@@ -181,13 +177,18 @@ konto-loeschen/         Löschweg ohne App       en/delete-account/
 stil.css                Tokens, Schrift und die Rechtsseiten
 start.css               nur die Startseite
 scrollen.js             weiches Scrollen mit dem Mausrad, auf jeder Seite
+bewegung.js             stehender Auftakt und Einblendungen, nur Startseite
 DESIGN.md               was auf der Startseite warum so gebaut ist
 schrift/nunito.woff2    Ueberschriften und Titel, Subset aus der App
 schrift/inter.woff2     Fliesstext, Labels und Zahlen, Subset aus der App
 schrift/OFL.txt         ihre Lizenz (SIL Open Font License 1.1, fuer beide)
-bilder/logo.svg         das App-Logo, zugleich Favicon
+bilder/logo.svg         das App-Icon mit Kachel, nur Favicon
 bilder/logo-180.png     dasselbe fuer den iOS-Homescreen
-bilder/app-*.webp       die fuenf Screenshots der Startseite
+bilder/zeichen.svg      Ring und Punkt in Weiss, fuer Kopf, Fuss und Auftakt
+bilder/schirm-*-de/en.webp  Aufnahmen der App 2.0 je Sprache, 600x1300
+bilder/foto-*.webp      Demo-Fotos (Pexels) im Auftakt
+bilder/app-*.webp, header.webp  Aufnahmen der alten App, auf keiner Seite mehr; die alten
+                        Store-Tafeln (tools/store_vorschau/bauen.py) lesen sie noch
 bilder/badge-*.png/svg  die offiziellen Store-Abzeichen (Marken von Google und Apple)
 ```
 
@@ -200,13 +201,13 @@ fuenf Faelle sie ausnimmt, steht in ihrem Kopf und in `DESIGN.md`. **Auf macOS h
 ganz heraus** — dort smootht schon das System jede Eingabe, und beides uebereinander liess die
 Seite beim Auslaufen hoch und runter springen.
 
-**Das Logo ist eine Datei fuer alles** (`bilder/logo.svg`): Marke im Kopf und Fuss jeder
-Seite und zugleich `rel="icon"`. Seine Geometrie ist woertlich aus
-`app/src/main/res/drawable/ic_launcher_foreground.xml` uebernommen — Ring um (54,52),
-Spiegel um (54,54), derselbe Terracotta-Verlauf. Wer das App-Icon aendert, aendert diese
-Datei mit, sonst tragen Store-Eintrag, Website und App drei verschiedene Zeichen. Bewusst
-eine gemeinsame Quelle statt eines zweiten, inline gezeichneten Logos: Zwei Fassungen
-laufen auseinander, und beim Icon faellt genau das nicht auf.
+**Das Logo gibt es zweimal, und das ist Absicht (seit 25.12.2026).** `bilder/zeichen.svg` ist
+nur Ring und Punkt, immer weiss, ohne Kachel und ohne Schatten (Vorgabe des Nutzers); es steht
+in Kopf, Fuss und auf den Bestaetigungsseiten und braucht deshalb immer Terracotta darunter.
+`bilder/logo.svg` ist das App-Icon mit Kachel und nur noch `rel="icon"`: Ein weisses Zeichen
+ohne Grund waere in einem hellen Browser-Reiter unsichtbar. Beide tragen die Geometrie aus
+`app/src/main/res/drawable/ic_launcher_foreground.xml` (Ring um 54,52, Punkt um 54,54) - wer
+das Icon aendert, aendert beide.
 
 **Zwei Stylesheets, und das ist Absicht.** `stil.css` trägt die Tokens, `@font-face`,
 **alles Gemeinsame** (Kopf, Marke, Sprachumschalter, Fokusring, Sprungmarke, Fuß) und die

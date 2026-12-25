@@ -3,57 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- noindex, solange die Angaben Platzhalter sind (siehe web/README.md).
-     Raus, sobald Anschrift und Kontakt stehen. -->
+<!-- noindex, solange die Angaben Platzhalter sind (README.md). -->
 <meta name="robots" content="noindex">
 <title>Reel Gusto — a reel becomes a recipe</title>
 <link rel="icon" href="../bilder/logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../bilder/logo-180.png">
 <meta name="description" content="Share a reel from TikTok or Instagram and you get a finished recipe back: ingredients, steps, picture. Made for two, with a shared weekly plan. The first 15 recipes cost nothing, then €2.99 a month.">
-<meta name="theme-color" content="#E8E2D6">
+<meta name="theme-color" content="#A7482E">
 <link rel="stylesheet" href="../stil.css">
 <link rel="stylesheet" href="../start.css">
-<!-- Weiches Scrollen mit dem Mausrad. Zugabe: Ohne die Datei scrollt die
-     Seite wie jede andere - siehe den Kopf von scrollen.js. -->
 <script src="../scrollen.js" defer></script>
+<script src="../bewegung.js" defer></script>
 <!--
-  Englische Fassung der Startseite. Die deutschen Fassungen sind die
-  verbindlichen - siehe den Hinweis am Fuss der Rechtsseiten.
-
-  Aufbau, Klassen und Reihenfolge sind woertlich dieselben wie in
-  ../index.html; wer dort etwas aendert, aendert es hier mit.
+  Statisch, ohne Build-Schritt, fuer GitHub Pages; alle Pfade relativ. Deutsch und
+  Englisch sind gleich gebaut: Wer hier etwas aendert, aendert beide.
+  Aufbau und Texte sind Vorgabe des Nutzers (DESIGN.md): Auftakt, Gruende mit
+  Symbolen, Preis, Verwandlung, Funktionen, Stimmen - in dieser Reihenfolge.
 -->
 </head>
 <body class="start">
 
 <a class="sprung" href="#inhalt">Skip to content</a>
 
-<!--
-  THESIS: This page shows the transformation itself - shared caption on the
-  left, finished recipe on the right - instead of the wall of icon-title-text
-  cards every app landing page in this category ships. And from every scroll
-  position it leads to one place: the get-it block.
-  OWN-WORLD: The app's palette (sand ground, ink depth, clay accent, sage as
-  the second voice), Domine for headings only, system sans for text, 28px
-  radii, NO shadows (separation comes from border and surface tone), drawn SVG
-  icons at one stroke weight. Two
-  saturated full-bleed bands break the light ground: the dark proof band and
-  the clay-gradient get-it band.
-  STORY: The visitor understands at a glance that a shared link becomes a clean
-  recipe; then sees the four reasons to want the app; believes them because
-  three are backed by real screenshots; gets it - knowing what it costs.
-  FIRST VIEWPORT: On the left the line "Your reels become recipes" at full display
-  size, deck, the get-it button, the price line and the honest status line; on
-  the right the phone with the real recipe list, slightly tilted. Plus, from the
-  first pixel and at every scroll position, the same button in the header.
-  FORM: The opened cookbook spread - text left, object right - second of the
-  derived structures. No seed key: Node is not installed on this machine, so
-  concept-seed.mjs could not run.
-  FINISH: unreviewed und undocumented ist unfertig; dieser Build endet mit der
-  Durchsicht, dem Urteil und DESIGN.md.
--->
-
-<!-- Die Symbole. Eine Strichstaerke (1.6), ein Stil, keine Emoji als Icon. -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
     <g id="i-kalender" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -76,17 +47,14 @@
       <path d="M3.5 19.5a6 6 0 0 1 12 0"/>
       <path d="M16 5.4a3 3 0 0 1 0 5.2M17 14.2a6 6 0 0 1 3.5 5.3"/>
     </g>
-    <!-- Portionen: der Stepper aus dem Rezeptdetail, minus links, plus rechts. -->
-    <g id="i-portionen" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <g id="i-portionen" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       <rect x="2.5" y="8" width="19" height="8" rx="4"/>
       <path d="M6 12h3.5M14.5 12h3.5M16.25 10.25v3.5"/>
     </g>
-    <!-- Der gefuellte Stern der Bewertungen. Der offene (i-stern) bleibt fuer die Liste. -->
-    <g id="i-stern-voll" fill="currentColor" stroke="none">
+        <g id="i-stern-voll" fill="currentColor" stroke="none">
       <path d="M12 3.6 14.4 8.9l5.8.7-4.3 4 1.1 5.7L12 16.5l-5 2.8 1.1-5.7-4.3-4 5.8-.7z"/>
     </g>
-    <!-- Von Hand eintragen: Stift auf Zeile. -->
-    <g id="i-stift" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <g id="i-stift" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       <path d="M15.6 4.6a2 2 0 0 1 2.8 2.8L9.6 16.2l-3.7.9.9-3.7z"/>
       <path d="M4.5 20.5h15"/>
     </g>
@@ -96,7 +64,7 @@
 <header class="kopf" id="seitenkopf">
   <div class="bahn kopf-reihe">
     <a class="marke" href="./">
-      <img class="marke-logo" src="../bilder/logo.svg" width="26" height="26" alt="">
+      <img class="marke-logo" src="../bilder/zeichen.svg" width="28" height="28" alt="">
       Reel Gusto
     </a>
     <nav class="kopf-nav" aria-label="Sections">
@@ -105,46 +73,19 @@
       <a class="nur-breit" href="#funktionen">Features</a>
       <span class="sprachen">
         <a href="../" hreflang="de">DE</a>
-        <span class="teiler" aria-hidden="true">·</span>
         <span aria-current="true">EN</span>
       </span>
-      <a class="knopf knopf-voll knopf-kopf" href="#holen">Download</a>
+      <a class="knopf knopf-hell knopf-kopf" href="#holen">Download</a>
     </nav>
   </div>
 </header>
 
 <main id="inhalt" tabindex="-1">
 
-  <!-- ------------------------------------------------------------------ -->
-  <section class="held-start">
-    <!--
-      Das Foto ist der Grund des ersten Bildes, nicht ein Bild daneben: Der
-      frueher hier stehende gekippte Telefonrahmen ist darin aufgegangen - das
-      Geraet auf der Arbeitsplatte IST das Telefon. Es liegt bewusst rechts und
-      der Text links; die Aufnahme ist so angelegt.
-
-      `object-fit: cover` fuellt die Bahn immer vollstaendig und schneidet den
-      Ueberschuss symmetrisch ab. Weisse Balken kann es damit nicht geben - auch
-      nicht auf 21:9, auch nicht auf 32:9. Was sich aendert, ist nur, wie viel
-      man sieht: auf einem Telefon hochkant die mittleren rund 40 Prozent.
-    -->
-    <img class="held-foto" src="../bilder/header.webp"
-         width="2560" height="1174" fetchpriority="high" decoding="async"
-         alt="A smartphone lying on a light wooden worktop showing the app recipe list, next to cherry tomatoes, a wooden spoon and dry spaghetti.">
-    <!--
-      KEIN Schleier hinter dem Text, und das ist gemessen: Auf dieser Platte
-      kommt Ink900 in der linken Bildhaelfte im Mittel auf 9,9:1 und im
-      dunkelsten Punkt noch auf 7,3:1 - kein einziger Messpunkt faellt unter
-      4,5:1. Wer das Foto gegen ein dunkleres tauscht, misst neu und legt
-      gegebenenfalls einen Sand50-Verlauf darunter; eine erste, dunklere Fassung
-      dieses Bildes kam im Schatten auf 2,5:1 und haette einen gebraucht.
-    -->
-    <div class="bahn held-raster">
+    <section class="held-start">
+        <div class="bahn held-raster">
       <div class="held-text">
-        <!-- Fixed breaks so the German and English line are the same height:
-             without them Domine set the English in two lines and the German
-             in three, at the same character count per line. -->
-        <h1>Your reels<br>become<br>recipes</h1>
+                <h1><span class="zeile">Your reels</span> <span class="zeile">become</span> <span class="zeile">recipes</span></h1>
         <p class="gross">
           Last night's pasta reel, that curry from your feed: Reel Gusto turns reels
           from TikTok and Instagram into real recipes. Collect everything you feel
@@ -152,28 +93,35 @@
           one app.
         </p>
         <div class="knopf-reihe">
-          <a class="knopf knopf-voll" href="#holen">
+          <a class="knopf knopf-hell" href="#holen">
             Download now
             <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pfeil-rechts"/></svg>
           </a>
-          <a class="knopf knopf-sand" href="#verwandlung">Explore now</a>
+          <a class="knopf knopf-rand" href="#verwandlung">Explore now</a>
         </div>
+      </div>
+      <div class="buehne">
+        <img class="buehne-ring" src="../bilder/zeichen.svg" width="580" height="580" alt="">
+        <div class="telefon"><img src="../bilder/schirm-feed-en.webp" width="600" height="1300" fetchpriority="high" decoding="async" alt="The app home screen: a full-screen recipe photo with the name Salmon Poke Bowl below."></div>
+        <img class="buehne-foto eins" src="../bilder/foto-pasta.webp" width="440" height="520" decoding="async" alt="">
+        <img class="buehne-foto zwei" src="../bilder/foto-shakshuka.webp" width="440" height="520" decoding="async" alt="">
       </div>
     </div>
   </section>
 
-  <!-- ------------------------------------------------------------------ -->
-  <section class="band" id="staerken">
-    <div class="bahn" data-auftritt-gruppe>
+    <div class="blatt-seite">
 
-      <div class="staerken-kopf" data-auftritt>
+  <section class="band" id="staerken">
+    <div class="bahn">
+
+      <div class="staerken-kopf">
         <p class="augenbraue">Your recipe collection</p>
         <h2>From your feed into the app</h2>
       </div>
 
       <div class="staerken-raster">
 
-        <article class="staerke" data-auftritt>
+        <article class="staerke">
           <svg class="staerke-zeichen" width="44" height="44" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-personen"/></svg>
           <h3>One cookbook for two</h3>
           <p>
@@ -182,7 +130,7 @@
           </p>
         </article>
 
-        <article class="staerke" data-auftritt>
+        <article class="staerke">
           <svg class="staerke-zeichen" width="44" height="44" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-kalender"/></svg>
           <h3>A weekly plan you share</h3>
           <p>
@@ -191,7 +139,7 @@
           </p>
         </article>
 
-        <article class="staerke" data-auftritt>
+        <article class="staerke">
           <svg class="staerke-zeichen" width="44" height="44" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-portionen"/></svg>
           <h3>Scale the servings</h3>
           <p>
@@ -200,7 +148,7 @@
           </p>
         </article>
 
-        <article class="staerke" data-auftritt>
+        <article class="staerke">
           <svg class="staerke-zeichen" width="44" height="44" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-stift"/></svg>
           <h3>Your own recipes</h3>
           <p>
@@ -213,30 +161,19 @@
     </div>
   </section>
 
-  <!-- ------------------------------------------------------------------ -->
-  <section class="band band-clay" id="holen">
-    <div class="bahn holen-raster" data-auftritt-gruppe>
+    <section class="band band-clay" id="holen">
+    <div class="bahn holen-raster">
 
-      <div class="holen-haupt" data-auftritt>
+      <div class="holen-haupt">
         <h2>The first 15 recipes are on us</h2>
-        <p class="gross" style="margin-top:var(--sp-xl)">
+        <p class="gross">
           Give Reel Gusto a try: the first 15 imports are on us, and we will do our
           best to win you over.
         </p>
 
-        <!--
-          Die offiziellen Abzeichen von Google und Apple, unveraendert aus deren
-          Markenportalen (Herkunft und Regeln: web/README.md). Sie sind
-          weiterhin KEINE Links: Die Store-Eintraege gibt es noch nicht, und
-          beide Richtlinien verlangen, dass das Abzeichen auf den Eintrag
-          zeigt. Deshalb steht neben jedem, woran es gerade ist - ohne diesen
-          Zusatz behauptet ein Abzeichen Verfuegbarkeit.
-
-          Die Masse am <img> sind die der Datei; die Anzeigehoehe steht in
-          start.css. Die beiden Play-Dateien sind auf ihre sichtbare Flaeche
-          zugeschnitten, damit sie neben dem Apple-Abzeichen gleich gross
-          stehen - der von Google verlangte Freiraum kommt aus dem Layout.
-        -->
+                <!-- Offizielle Abzeichen (Marken von Google und Apple): nicht einfaerben, nicht
+             verzerren. Stehen die Eintraege, wird aus dem div ein Verweis und das
+             Statuswort faellt weg - README.md. -->
         <div class="store-liste">
           <div class="store-badge">
             <img src="../bilder/badge-google-play-en.png"
@@ -253,17 +190,9 @@
         </div>
       </div>
 
-      <!--
-        Die beiden Tarife nebeneinander. Der Umschalter monatlich/jaehrlich ist
-        ein Paar Radio-Knoepfe plus :has() und KEIN JavaScript: Die Seite kommt
-        sonst ohne aus, und ein Preis, den erst ein Skript einsetzt, ist bei
-        abgeschaltetem JavaScript ein leeres Feld. Wo :has() fehlt, bleibt der
-        MONATSPREIS stehen - also der hoehere. Eine Anzeige, die zu niedrig
-        faellt, waere die falsche Richtung (PAngV).
-      -->
-      <div class="plan-paar">
+            <div class="plan-paar">
 
-        <article class="plan" data-auftritt style="--i:1">
+        <article class="plan">
           <h3>Free</h3>
           <p class="plan-satz">Everything you need to start.</p>
           <ul class="plan-liste">
@@ -275,7 +204,7 @@
           </ul>
         </article>
 
-        <article class="plan plan-voll" data-auftritt style="--i:1">
+        <article class="plan plan-voll">
           <div class="takt-schalter">
             <input class="takt-eingabe" type="radio" name="takt" id="takt-monat" checked>
             <label for="takt-monat">Monthly</label>
@@ -305,11 +234,10 @@
     </div>
   </section>
 
-  <!-- ------------------------------------------------------------------ -->
-  <section class="band band-dunkel" id="verwandlung">
+    <section class="band band-dunkel" id="verwandlung">
     <div class="bahn">
 
-      <div class="verwandlung-kopf" data-auftritt>
+      <div class="verwandlung-kopf">
         <h2>This caption becomes this recipe</h2>
         <p class="gross">
           In the caption the quantities sit mid-sentence, between emoji and hashtags,
@@ -332,21 +260,16 @@ everything else in the video 👆 don't forget to save
 <span class="hash">#pasta #lemonpasta #weeknightdinner #recipes</span></p>
         </div>
 
-        <!--
-          Ein Pfeil, EINE Richtung. Hier stand ein Doppelpfeil, und der
-          behauptete, die Verwandlung liefe auch rueckwaerts - aus dem Rezept
-          wieder eine Caption. Sie laeuft von links nach rechts, und nur so.
-        -->
-        <div class="pfeil" aria-hidden="true">
+                <div class="pfeil" aria-hidden="true">
           <svg viewBox="0 0 24 24"><use href="#i-pfeil-rechts"/></svg>
         </div>
 
         <div class="blatt blatt-rezept">
           <div class="blatt-kopf">
-            <span class="blatt-marke stufe" style="--i:0">In your cookbook</span>
+            <span class="blatt-marke">In your cookbook</span>
           </div>
-          <div class="rezept-titel stufe" style="--i:1">Creamy lemon pasta with spinach</div>
-          <div class="rezept-meta stufe" style="--i:2">
+          <div class="rezept-titel">Creamy lemon pasta with spinach</div>
+          <div class="rezept-meta">
             <span class="marke-chip">
               <svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-topf"/></svg>
               Pasta
@@ -355,7 +278,7 @@ everything else in the video 👆 don't forget to save
           </div>
 
           <div class="rezept-spalten">
-            <div class="stufe" style="--i:3">
+            <div class="stufe">
               <h3>Ingredients</h3>
               <ul class="zutaten">
                 <li class="gruppe">For the sauce</li>
@@ -369,7 +292,7 @@ everything else in the video 👆 don't forget to save
                 <li><span class="menge">2 tbsp</span> olive oil</li>
               </ul>
             </div>
-            <div class="stufe" style="--i:4">
+            <div class="stufe">
               <h3>Method</h3>
               <ol class="schritte">
                 <li><span class="nr">1</span><span>Cook the linguine until al dente, keep a cup of the cooking water.</span></li>
@@ -385,12 +308,17 @@ everything else in the video 👆 don't forget to save
     </div>
   </section>
 
-  <!-- ------------------------------------------------------------------ -->
-  <section class="band" id="funktionen">
+    <section class="band" id="funktionen">
     <div class="bahn">
+      <!-- Ein Geraet, vier Gruende: bewegung.js laesst Text und Bildschirm beim Scrollen
+           wechseln. Am Telefon eine Reihe zum Wischen, ohne Skript vier Zeilen. -->
+      <div class="rundgang">
+        <div class="rundgang-feld">
+          <div class="balken" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <div class="zuege">
 
-      <div class="zug" data-auftritt-gruppe>
-        <div class="zug-text" data-auftritt>
+      <div class="zug">
+        <div class="zug-text">
           <h2>One code, and you cook from one book</h2>
           <p class="gross">
             Your invitation code sits in the settings. Whoever redeems it sees your
@@ -406,17 +334,16 @@ everything else in the video 👆 don't forget to save
               <span>Whoever you would rather not see right now, you hide.</span></li>
           </ul>
         </div>
-        <div class="zug-bild" data-auftritt style="--i:1">
+        <div class="zug-bild">
           <div class="telefon">
-            <img class="schirm-bild" src="../bilder/app-kochbuecher.webp"
-                 width="640" height="1436" loading="lazy" decoding="async"
+            <img class="schirm-bild" src="../bilder/schirm-kochbuecher-en.webp" width="600" height="1300" loading="lazy" decoding="async"
                  alt="Cookbook settings: your own invitation code and one linked cookbook.">
           </div>
         </div>
       </div>
 
-      <div class="zug zug-gedreht" data-auftritt-gruppe>
-        <div class="zug-text" data-auftritt>
+      <div class="zug zug-gedreht">
+        <div class="zug-text">
           <h2>What gets cooked this week</h2>
           <p class="gross">
             One tap puts a recipe into the week, and from the list you can add five at
@@ -430,17 +357,16 @@ everything else in the video 👆 don't forget to save
               <span>Whose plan you see, you set yourself.</span></li>
           </ul>
         </div>
-        <div class="zug-bild" data-auftritt style="--i:1">
+        <div class="zug-bild">
           <div class="telefon">
-            <img class="schirm-bild" src="../bilder/app-woche.webp"
-                 width="640" height="1436" loading="lazy" decoding="async"
+            <img class="schirm-bild" src="../bilder/schirm-woche-en.webp" width="600" height="1300" loading="lazy" decoding="async"
                  alt="The weekly plan with six planned recipes and the dice button in the bottom right.">
           </div>
         </div>
       </div>
 
-      <div class="zug" data-auftritt-gruppe>
-        <div class="zug-text" data-auftritt>
+      <div class="zug">
+        <div class="zug-text">
           <h2>While you cook, the screen stays on</h2>
           <p class="gross">
             In cook mode one step stands large on the screen, you tick off ingredients
@@ -454,24 +380,16 @@ everything else in the video 👆 don't forget to save
               <span>Half an hour later you are still on the right step.</span></li>
           </ul>
         </div>
-        <div class="zug-bild" data-auftritt style="--i:1">
+        <div class="zug-bild">
           <div class="telefon">
-            <img class="schirm-bild" src="../bilder/app-kochmodus.webp"
-                 width="640" height="1436" loading="lazy" decoding="async"
-                 alt="Cooking mode: step 1 of 5 shown large, with that step's ingredients below it, one of them ticked off.">
+            <img class="schirm-bild" src="../bilder/schirm-kochmodus-en.webp" width="600" height="1300" loading="lazy" decoding="async"
+                 alt="Cooking mode: step 2 of 5 shown large, with that step's ingredients below it.">
           </div>
         </div>
       </div>
 
-      <!--
-        Nutrition comes LAST and stays understated: it is an estimate, and a
-        calorie figure looks the same estimated as measured. Heading, body text
-        AND the first bullet all say so - whoever shortens this block removes
-        exactly the part that makes it true. No nutrition-label look, no wording
-        that suggests a mandatory declaration (EU FIC).
-      -->
-      <div class="zug zug-gedreht" data-auftritt-gruppe>
-        <div class="zug-text" data-auftritt>
+            <div class="zug zug-gedreht">
+        <div class="zug-text">
           <h2>Roughly what is in it</h2>
           <p class="gross">
             For every recipe the app estimates the nutrition: energy, protein, fat and
@@ -487,56 +405,20 @@ everything else in the video 👆 don't forget to save
               <span>Change an ingredient and the app estimates again when you save.</span></li>
           </ul>
         </div>
-        <div class="zug-bild" data-auftritt style="--i:1">
+        <div class="zug-bild">
           <div class="telefon">
-            <img class="schirm-bild" src="../bilder/app-naehrwerte.webp"
-                 width="640" height="1436" loading="lazy" decoding="async"
+            <img class="schirm-bild" src="../bilder/schirm-naehrwerte-en.webp" width="600" height="1300" loading="lazy" decoding="async"
                  alt="A recipe's nutrition tab: estimated values per 100 g and the per-ingredient breakdown below.">
           </div>
         </div>
       </div>
-
-
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- ------------------------------------------------------------------ -->
-  <section class="band band-sand" id="stimmen">
-    <div class="bahn" data-auftritt-gruppe>
-
-      <div class="staerken-kopf" data-auftritt>
-        <p class="augenbraue">Voices</p>
-        <h2>Saw the reel, cooked the recipe</h2>
-      </div>
-
-      <!--
-        Die Namen sind seit dem 11.09.2026 echte Tester aus dem Umfeld (Karin,
-        Joana und Arthur, Justin); die Saetze sind ihnen zugeschrieben, aber
-        noch nicht woertlich von ihnen bestaetigt. Vor dem Store-Start jede
-        Stimme einmal freigeben lassen: Eine Bewertung, die so nie gefallen
-        ist, bleibt irrefuehrende Werbung (Paragraf 5b Absatz 3 UWG).
-      -->
-      <div class="stimmen-raster">
-        <figure class="stimme" data-auftritt>
-          <div class="sterne" role="img" aria-label="5 out of 5 stars"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-stern-voll"/></svg><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-stern-voll"/></svg><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-stern-voll"/></svg><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-stern-voll"/></svg><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-stern-voll"/></svg></div>
-          <blockquote>I share the reels straight out of Instagram now. At the weekend I cook whatever I spotted during the week.</blockquote>
-          <figcaption>Karin</figcaption>
-        </figure>
-        <figure class="stimme" data-auftritt>
-          <div class="sterne" role="img" aria-label="5 out of 5 stars"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-stern-voll"/></svg><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-stern-voll"/></svg><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-stern-voll"/></svg><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-stern-voll"/></svg><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-stern-voll"/></svg></div>
-          <blockquote>Thanks to Reel Gusto we plan our whole week in two minutes, no fuss.</blockquote>
-          <figcaption>Joana and Arthur</figcaption>
-        </figure>
-        <figure class="stimme" data-auftritt>
-          <div class="sterne" role="img" aria-label="5 out of 5 stars"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-stern-voll"/></svg><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-stern-voll"/></svg><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-stern-voll"/></svg><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-stern-voll"/></svg><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-stern-voll"/></svg></div>
-          <blockquote>Half my camera roll was screenshots of recipes. Now they are all in Reel Gusto.</blockquote>
-          <figcaption>Justin</figcaption>
-        </figure>
-      </div>
-
-    </div>
-  </section>
-
+</div>
 </main>
 
 <footer class="seitenfuss">
@@ -544,12 +426,11 @@ everything else in the video 👆 don't forget to save
     <div class="fuss-raster">
       <div>
         <a class="fuss-marke" href="./">
-          <img class="marke-logo" src="../bilder/logo.svg" width="24" height="24" alt="">
+          <img class="marke-logo" src="../bilder/zeichen.svg" width="28" height="28" alt="">
           Reel Gusto
         </a>
         <p class="fuss-satz">
-          Recipes from reels, sorted and translated. In preparation for Android, in the
-          works for iPhone.
+          Recipes from reels, sorted and translated.
         </p>
       </div>
       <div class="fuss-spalte">
@@ -575,113 +456,11 @@ everything else in the video 👆 don't forget to save
       <span>© 2026 Reel Gusto · The German version is the binding one.</span>
       <span class="sprachen">
         <a href="../" hreflang="de">DE</a>
-        <span class="teiler" aria-hidden="true">·</span>
         <span aria-current="true">EN</span>
       </span>
     </div>
   </div>
 </footer>
-
-<script>
-/*
-  Wortgleich mit ../index.html - siehe die Begruendung dort.
-*/
-(function () {
-  var kopf = document.getElementById('seitenkopf');
-  var amAnschlag = false;
-  addEventListener('scroll', function () {
-    var jetzt = scrollY > 8;
-    if (jetzt !== amAnschlag) {
-      amAnschlag = jetzt;
-      kopf.setAttribute('data-gescrollt', jetzt ? 'ja' : 'nein');
-    }
-  }, { passive: true });
-
-  var ruhig = matchMedia('(prefers-reduced-motion: reduce)');
-  if (ruhig.matches || !('IntersectionObserver' in window)) return;
-
-  document.documentElement.classList.add('auftritt-an');
-
-  var beobachter = new IntersectionObserver(function (eintraege, b) {
-    eintraege.forEach(function (e) {
-      if (!e.isIntersecting) return;
-      e.target.classList.add('ist-da');
-      b.unobserve(e.target);
-    });
-  }, {
-    /*
-      Kein `threshold`, sondern ein von unten eingezogener Rand: Ein Schwellwert
-      in Prozent wartet bei einer Bahn, die hoeher ist als das Fenster, auf
-      etwas, das nie eintritt. So tritt jede Bahn ein, sobald sie ein Stueck
-      weit im Bild steht - egal wie hoch sie ist.
-    */
-    rootMargin: '0px 0px -12% 0px'
-  });
-
-  var sofort = [];
-
-  /*
-    Was beim Laden schon ANGESCHNITTEN ist - oder knapp darunter liegt -,
-    gehoert zum Auftakt und nicht zum Scrollen. Unter dem Foto steht auf jedem
-    Fenster ein Stueck der naechsten Bahn im Bild; wartete sie auf den
-    Beobachter, waere sie ein leerer Streifen, und zwar so lange, bis sie zu
-    zwoelf Prozent im Bild steht. Sie laeuft deshalb im ersten Bild mit, nur
-    zeitversetzt dahinter (`.im-ersten-bild`).
-
-    Gemessen wird mit einem Drittel Fensterhoehe VORLAUF, und das ist der
-    Punkt: Was man vom naechsten Block zuerst sieht, ist seine Polsterung -
-    auf 900px Fensterhoehe faengt sein Inhalt erst rund 30px unter der Kante
-    an. Ohne Vorlauf zaehlte er als "nicht im Bild", und der erste Zentimeter
-    Scrollen zeigte wieder einen leeren Block.
-  */
-  function anmelden(el) {
-    if (el.getBoundingClientRect().top < innerHeight * 1.33) {
-      el.classList.add('im-ersten-bild');
-      sofort.push(el);
-    } else {
-      beobachter.observe(el);
-    }
-  }
-
-  var block = document.getElementById('verwandlung-block');
-  if (block) {
-    block.classList.add('laeuft');
-    anmelden(block);
-  }
-
-  /*
-    Beobachtet wird die GRUPPE - und nur dort, wo es keine gibt, das Einzelteil
-    (`:not([data-auftritt-gruppe] *)`). Mit einem Beobachter je Teil entschied
-    dessen Hoehe im Fenster ueber den Zeitpunkt: Der Kopf einer Bahn stand
-    fertig da, waehrend die Spalten darunter noch nicht angefangen hatten.
-  */
-  Array.prototype.forEach.call(
-    document.querySelectorAll(
-      '[data-auftritt-gruppe], [data-auftritt]:not([data-auftritt-gruppe] *)'
-    ),
-    anmelden
-  );
-
-  /*
-    Zwei Bilder warten, bevor `.ist-da` faellt: Im selben Bild gesetzt, in dem
-    `.auftritt-an` den ausgeblendeten Grundzustand ueberhaupt erst einfuehrt,
-    sieht der Browser keinen Wechsel und ueberspringt den Uebergang - das
-    Stueck stuende dann hart da, statt mitzulaufen.
-
-    Der Timer daneben ist die Sicherung, und er ist keine Zierde: In einem
-    Hintergrund-Tab zeichnet der Browser keine Bilder, `requestAnimationFrame`
-    kommt also nie - der angeschnittene Block bliebe unsichtbar, bis der Tab
-    nach vorn geholt wird. Zweimal gesetzt schadet nicht, `classList.add`
-    aendert beim zweiten Mal nichts.
-  */
-  function auftaktZeigen() {
-    for (var i = 0; i < sofort.length; i++) sofort[i].classList.add('ist-da');
-  }
-
-  requestAnimationFrame(function () { requestAnimationFrame(auftaktZeigen); });
-  setTimeout(auftaktZeigen, 120);
-})();
-</script>
 
 </body>
 </html>

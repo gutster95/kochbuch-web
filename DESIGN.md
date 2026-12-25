@@ -1,5 +1,42 @@
 # Die Gestaltung der Startseite
 
+## Stand seit dem 25.12.2026: Look der App 2.0
+
+**Dieser Abschnitt gilt.** Alles darunter beschreibt die Fassung vom August bis Oktober 2026
+und ist nur noch Begründung und Vorgeschichte (Schrift, Ton der Texte, `scrollen.js` gelten
+weiter, ebenso der Aufbau; Bauteile und Auftritte nicht).
+
+- **Aufbau und Texte sind die der Fassung vom Herbst 2026, und das ist Vorgabe des Nutzers:**
+  Auftakt → vier Gründe mit Symbolen → **sofort der Preis** → Caption wird Rezept → vier
+  Funktionen mit Gerät → Stimmen. Ein Umbau mit den Store-Titeln, ohne Symbole und mit dem
+  Preis am Ende stand am 25.12.2026 kurz im Zweig und wurde verworfen (Conversion).
+- **Das Telefon im Auftakt ist nie angeschnitten** und sitzt in der sichtbaren
+  Terracotta-Fläche mittig. Deshalb trägt `.held-start` unten genau `--ueberlappung` Zugabe.
+- **Das Blatt:** Helle Fläche mit 40 px runden Ecken schiebt sich über Terracotta
+  (`--ueberlappung`), auf der Startseite wie auf den Rechtsseiten (`.titelflaeche`, `.bogen`).
+  Die Fläche darüber braucht deshalb unten entsprechend mehr Innenabstand.
+- **Karten ohne Rahmen:** `Sand50` auf `Sand100`. Keine Schatten, keine Trennlinien, keine
+  Verläufe. Knöpfe sind Pillen mit 56 px Höhe.
+- **Das Zeichen ist immer weiß**, ohne Kachel und Schatten (`bilder/zeichen.svg`). Darum ist
+  der Kopf auf jeder Seite Terracotta.
+- **Der Auftakt bleibt stehen, das Blatt schiebt sich darüber** (Wunsch des Nutzers, wie das
+  Rezept über sein Bild in der App). `position: sticky` mit einer Höhe, die `bewegung.js`
+  misst: Am Handy ist der Auftakt höher als das Fenster und darf erst haften, wenn das
+  Telefon ganz im Bild war. Ohne Skript scrollt er normal.
+- **Bewegung ist dezent und einmalig** (`bewegung.js`, `start.css` unter „Bewegung"):
+  Überschriften Wort für Wort, der Rest steigt gestaffelt ein, nichts läuft endlos.
+  Ausgeblendet wird erst, wenn das Skript `bewegt` gesetzt hat; bei „Bewegung reduzieren" gar
+  nicht. Der Preisumschalter bleibt reines CSS (`:has`).
+- **Die vier Funktionen teilen sich ein Gerät** (`.rundgang`). Vier Zeilen, abwechselnd links
+  und rechts, wiederholten sich zu stark (Rückmeldung vom 25.12.2026). Ab 48rem haftet das Feld,
+  beim Scrollen wechseln Text und Bildschirm, die Balken stammen aus dem Kochmodus. Der
+  Bildschirm rastet je Abschnitt ein und klebt nicht am Finger, sonst bliebe er halb verschoben
+  stehen. Am Telefon passen Text und Gerät nicht zusammen ins Fenster, dort wird gewischt. Ohne
+  Skript und bei „Bewegung reduzieren" stehen auf breiten Fenstern vier normale Zeilen da.
+- **Weggefallen:** Holztisch-Foto (zeigte die alte App) und das dunkle Band.
+- **Aussparung im Telefon** malt `.telefon::after`, weil sie nur in einem Teil der Aufnahmen
+  steckt. Neue Aufnahmen: 600×1300, je Sprache eine.
+
 Beschreibt, was in `start.css` und `index.html` **tatsächlich gebaut** ist — nicht, was
 einmal geplant war. Für die Rechtsseiten gilt weiterhin `stil.css`; die beiden Welten
 teilen sich nur die Tokens.

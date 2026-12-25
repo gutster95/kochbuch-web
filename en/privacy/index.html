@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#E8E2D6">
+<meta name="theme-color" content="#A7482E">
 <!-- noindex, solange die Angaben Platzhalter sind (siehe web/README.md).
      Raus, sobald Anschrift und Kontakt stehen. -->
 <meta name="robots" content="noindex">
@@ -25,14 +25,13 @@
 
 <header class="kopf">
   <div class="kopf-inhalt">
-    <a class="marke" href="../../en/"><img class="marke-logo" src="../../bilder/logo.svg" width="26" height="26" alt="">Reel Gusto</a>
+    <a class="marke" href="../../en/"><img class="marke-logo" src="../../bilder/zeichen.svg" width="28" height="28" alt="">Reel Gusto</a>
     <nav class="kopf-nav" aria-label="Sections">
       <a class="nur-breit" href="../../en/#verwandlung">How it works</a>
       <a class="nur-breit" href="../../en/#funktionen">Features</a>
       <a class="nur-breit" href="../../en/#holen">Price</a>
       <span class="sprachen">
         <a href="../../datenschutz/index.html" hreflang="de">DE</a>
-        <span class="teiler" aria-hidden="true">·</span>
         <span aria-current="true">EN</span>
       </span>
     </nav>
@@ -40,7 +39,8 @@
 </header>
 
 <main id="inhalt" tabindex="-1">
-  <div class="inhalt">
+  <div class="titelflaeche">
+    <div class="inhalt">
 
     <h1>Privacy Policy</h1>
     <p class="stand">Last updated: <span class="todo">insert DD/MM/YYYY</span></p>
@@ -50,6 +50,10 @@
       with people you invite. Everything processed for that is listed here — including the
       parts we are not thrilled about.
     </p>
+    </div>
+  </div>
+  <div class="bogen">
+  <div class="inhalt">
 
     <nav class="verzeichnis" aria-label="Contents">
       <ol>
@@ -98,6 +102,12 @@
       The email address must be confirmed before the account can be used. We send a single
       message containing an activation link for that.
     </p>
+    <p>
+      If you sign in <strong>with Google or Apple</strong> instead, we receive your email
+      address, an identifier for your account and, where provided, your name. We never learn
+      your Google or Apple password. With Apple you can hide your address; we then only see a
+      relay address.
+    </p>
 
     <h3>Recipes and everything attached to them</h3>
     <p>
@@ -109,8 +119,8 @@
     </p>
     <p>
       We also temporarily store the <strong>original text of the post</strong> and, where
-      produced, a <strong>transcript of the audio</strong>. They exist solely so a failed
-      recipe can be re-analysed without fetching the post again, and are deleted
+      produced, a <strong>transcript of the audio</strong>. They are used to fill in missing
+      details such as the number of servings and to look into processing errors, and are deleted
       automatically after 90 days (see <a href="#retention">Retention</a>).
     </p>
     <p>
@@ -123,7 +133,25 @@
     <p>
       If you share your cookbook with someone, we store the link between the two accounts as
       well as the <strong>invitation code</strong> created for it, its expiry time and who
-      redeemed it.
+      redeemed it, and whether you allowed the other person to edit your recipes.
+    </p>
+    <p>
+      If you pass on a single recipe with a <strong>share link</strong>, we store the link's
+      code, the recipe, your account and the expiry date.
+    </p>
+
+    <h3>Feedback</h3>
+    <p>
+      If you send us feedback from the app, we store your message together with your email
+      address, app version, device model and language so we can reply and reproduce problems.
+    </p>
+
+    <h3>Reporting and blocking</h3>
+    <p>
+      If you report a recipe, we store your reason and comment together with the recipe's
+      title, image address and source and the identifiers of both accounts; the report also
+      reaches us by email with your address and device details. If you block someone, we store
+      that you blocked them. We do not tell the other side who reported or blocked them.
     </p>
 
     <h3>Imports and subscription</h3>
@@ -152,6 +180,8 @@
           <tr><td>Creating and running the account, sign-in, confirmation email</td><td>Art. 6(1)(b) GDPR (performance of a contract)</td></tr>
           <tr><td>Storing, syncing and sharing recipes; weekly plan and favourites</td><td>Art. 6(1)(b) GDPR</td></tr>
           <tr><td>Fetching a post and turning it into a recipe</td><td>Art. 6(1)(b) GDPR</td></tr>
+          <tr><td>Answering and evaluating feedback</td><td>Art. 6(1)(f) GDPR (legitimate interest in answering requests and improving the app)</td></tr>
+          <tr><td>Reviewing reports, enforcing blocks</td><td>Art. 6(1)(f) GDPR (legitimate interest in protecting users and third-party rights)</td></tr>
           <tr><td>Counting free imports, checking the subscription</td><td>Art. 6(1)(b) GDPR</td></tr>
           <tr><td>Caching posts already fetched, to avoid cost and load</td><td>Art. 6(1)(f) GDPR (legitimate interest in running the service sustainably)</td></tr>
           <tr><td>Operation, security, abuse prevention, troubleshooting</td><td>Art. 6(1)(f) GDPR</td></tr>
@@ -181,13 +211,13 @@
           </tr>
           <tr>
             <td><strong>Apify</strong><br>Apify Technologies s.r.o., Czechia</td>
-            <td>Fetching the publicly available post behind the link</td>
+            <td>Fetching the publicly available post behind the link and, if the recipe is not in the text, the transcript of the audio. For the latter, a program by the third-party developer <code>sian.agency</code> runs on Apify's platform</td>
             <td>the post URL only — no reference to your account</td>
           </tr>
           <tr>
             <td><strong>Google</strong><br>Google Ireland Ltd. / Google LLC (USA)</td>
-            <td>Language model (Gemini) that writes out title, ingredients and cooking steps from the text and translates foreign-language recipes</td>
-            <td>the post text or transcript, with no account reference</td>
+            <td>Language model (Gemini) that writes out title, ingredients and cooking steps from the text, translates foreign-language recipes and estimates nutrition</td>
+            <td>the post text or transcript and, for nutrition and translation, the details in the recipe, all with no account reference</td>
           </tr>
           <tr>
             <td><strong>RevenueCat</strong><br>RevenueCat Inc., USA</td>
@@ -196,8 +226,8 @@
           </tr>
           <tr>
             <td><strong>Brevo</strong><br>Sendinblue SAS, France</td>
-            <td>Sending confirmation and password emails</td>
-            <td>email address</td>
+            <td>Sending confirmation and password emails; delivering your feedback and reports to us</td>
+            <td>email address and, for feedback and reports, the message with the device details listed above</td>
           </tr>
           <tr>
             <td><strong>Google Workspace</strong><br>Google Ireland Ltd. / Google LLC (USA)</td>
@@ -211,7 +241,8 @@
       <strong>Google Play and Apple</strong> are <em>not</em> processors but independent
       controllers: the subscription contract is concluded with them, they handle payment and
       remit VAT. Their own privacy notices apply to that processing. We only learn
-      <em>that</em> a subscription exists — not how it was paid for.
+      <em>that</em> a subscription exists — not how it was paid for. Google and Apple are also
+      independent controllers for signing in with their accounts.
     </p>
 
     <div class="hinweis">
@@ -246,7 +277,12 @@
           <tr><td>Account, recipes, images, weekly plan, favourites</td><td>until you delete your account</td></tr>
           <tr><td>Original text and transcript of a post</td><td><strong>90 days</strong>, then removed automatically</td></tr>
           <tr><td>Cache of fetched posts</td><td><strong>90 days</strong>, then deleted automatically</td></tr>
+          <tr><td>Copy of a recipe passed on by link</td><td>until the recipient deletes it; for the original text and transcript in it, the 90 days start again when the copy is accepted</td></tr>
           <tr><td>Invitation codes</td><td>7 days, then invalid</td></tr>
+          <tr><td>Share links</td><td>valid for 30 days, deleted about a week later at the latest</td></tr>
+          <tr><td>Feedback</td><td>in the database until you delete your account; the message in our mailbox until your request is dealt with</td></tr>
+          <tr><td>Reports</td><td>one year in the database, then deleted automatically; the related email until the case is closed</td></tr>
+          <tr><td>Blocks</td><td>until you lift them or either account is deleted</td></tr>
           <tr><td>Server connection data</td><td>short-term, for troubleshooting</td></tr>
         </tbody>
       </table>
@@ -260,33 +296,45 @@
 
     <h2 id="shared">7. Shared cookbooks</h2>
     <p>
-      When someone redeems your invitation code, both sides can see each other's recipes and
+      When someone redeems your invitation code, both sides can see each other's recipes
       as well as the other's <strong>display name and profile picture</strong>.
       The weekly plan is kept jointly. <strong>Favourites stay private</strong> and are never
       shared.
     </p>
     <p>
-      Other people's recipes can be viewed and cooked, but not edited or deleted. You can
+      Other people's recipes can be viewed and cooked, but not deleted. The other side can
+      edit yours only if you allow it in the settings. Anyone who can see a recipe can set its
+      image. You can
       undo the link at any time in the settings; the other side's recipes then disappear from
       your view.
+    </p>
+    <p>
+      <strong>Share links:</strong> anyone who is signed in and has the link can view the
+      recipe and save their own copy, including the image and source details. That copy remains
+      even if you delete your recipe or your account. Recipes from linked cookbooks can be
+      passed on too, which means the other side can also pass on yours.
     </p>
 
     <h2 id="thirdparty">8. Third-party content from TikTok and Instagram</h2>
     <p>
       When you import a link, we fetch the publicly available post and store recipe details,
-      a preview image and the post's author information from it. This may involve personal
+      the address of the preview image and the post's author information from it. This may involve personal
       data of <strong>third parties</strong> — for example the name of the person who
       published the post. The legal basis is Art. 6(1)(f) GDPR; our legitimate interest is
       keeping a recipe traceable to its source.
     </p>
     <p>
-      <strong>Preview images are not publicly accessible.</strong> They are held in closed
-      storage and served only to signed-in accounts allowed to see the recipe in question.
+      <strong>The preview image itself is stored only on your device.</strong> Images from earlier
+      imports remain on our server until they have been transferred to your devices; to track
+      this, we temporarily note which images have arrived, using a random device identifier. The app loads
+      it directly from the network in question, which receives your IP address as with any page
+      view. The same happens on the devices of people allowed to see the recipe. Photos you
+      add yourself are held in your account, in closed storage.
     </p>
     <p>
       If you are the author of a post and do not want its content processed in Reel Gusto,
-      write to <a href="mailto:info@reelgusto.de">info@reelgusto.de</a> — we will remove
-      it and block the source from future imports.
+      write to <a href="mailto:info@reelgusto.de">info@reelgusto.de</a> and include the link —
+      we will review it and remove the content derived from it.
     </p>
 
     <h2 id="ondevice">9. The language model and what stays on your device</h2>
@@ -295,8 +343,14 @@
       model writes out title, ingredients and cooking steps and, where needed, translates
       them into your device language. For that the text goes through our server to Google's
       Gemini — with no account reference and no identifier, just the text itself (see
-      <a href="#recipients">section 4</a>). The same happens when you choose
-      <em>Re-analyse</em> in the app; that works at most three times a day per recipe.
+      <a href="#recipients">section 4</a>). If you change a recipe's
+      ingredients, the same model estimates the nutrition again; the ingredients are sent the
+      same way.
+    </p>
+    <p>
+      The app detects a text's language directly on your device. On Android it uses Google's
+      <em>ML Kit</em>: the text stays on the device, but according to Google it may receive
+      technical usage and device data.
     </p>
     <p>
       Your device holds a copy of your recipes so the app starts without waiting. It is
@@ -344,6 +398,7 @@
     </p>
 
   </div>
+  </div>
 </main>
 
 <footer class="seitenfuss">
@@ -351,10 +406,10 @@
     <div class="fuss-raster">
       <div>
         <a class="fuss-marke" href="../../en/">
-          <img class="marke-logo" src="../../bilder/logo.svg" width="24" height="24" alt="">
+          <img class="marke-logo" src="../../bilder/zeichen.svg" width="28" height="28" alt="">
           Reel Gusto
         </a>
-        <p class="fuss-satz">Recipes from reels, sorted and translated. In preparation for Android, in the works for iPhone.</p>
+        <p class="fuss-satz">Recipes from reels, sorted and translated.</p>
       </div>
       <div class="fuss-spalte">
         <b>The app</b>
@@ -378,7 +433,6 @@
       <span>© 2026 Reel Gusto</span>
       <span class="sprachen">
         <a href="../../" hreflang="de">DE</a>
-        <span class="teiler" aria-hidden="true">·</span>
         <span aria-current="true">EN</span>
       </span>
     </div>
